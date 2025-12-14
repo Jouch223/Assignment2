@@ -1,0 +1,126 @@
+@model BookManagementSystem.Models.Review
+
+@{
+    ViewBag.Title = "Add Review";
+    var bookId = ViewBag.BookId as int?;
+    var bookTitle = ViewBag.BookTitle as string;
+}
+
+<div class="add-review-page">
+    <!-- Breadcrumb Navigation -->
+    <div class="breadcrumb">
+        @Html.ActionLink("Home", "Index", "Home") &gt;
+        @Html.ActionLink("Books", "Index", "Books") &gt;
+        @Html.ActionLink(bookTitle, "Details", "Books", new { id = bookId }, null) &gt;
+        <span>Add Review</span>
+    </div>
+
+    <h2>Add Review for "@bookTitle"</h2>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-horizontal">
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+            <!-- Hidden field for BookId -->
+            @Html.HiddenFor(model => model.BookId)
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ReviewerName, htmlAttributes: new { @class = "control-label" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ReviewerName, new { htmlAttributes = new { @class = "form-control", placeholder = "Your name" } })
+                    @Html.ValidationMessageFor(model => model.ReviewerName, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.Rating, htmlAttributes: new { @class = "control-label" })
+                <div class="col-md-10">
+                    <div class="rating-input">
+                        <div class="star-rating">
+                            @for (int i = 1; i <= 5; i++)
+                            {
+                                <span class="star" data-rating="@i">бя</span>
+                            }
+                            @Html.HiddenFor(model => model.Rating, new { id = "rating-value" })
+                        </div>
+                        <div class="rating-labels">
+                            <span class="rating-text">Select a rating:</span>
+                            <span class="selected-rating" id="selected-rating-text">Not rated</span>
+                        </div>
+                        @Html.ValidationMessageFor(model => model.Rating, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ReviewText, htmlAttributes: new { @class = "control-label" })
+                <div class="col-md-10">
+                    @Html.TextAreaFor(model => model.ReviewText, new { @class = "form-control", rows = 6, placeholder = "Write your review here... (maximum 500 characters)" })
+                    <div class="character-count">
+                        <span id="char-count">0</span>/500 characters
+                    </div>
+                    @Html.ValidationMessageFor(model => model.ReviewText, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Submit Review" class="btn btn-primary" />
+                    @Html.ActionLink("Cancel", "Details", "Books", new { id = bookId }, new { @class = "btn btn-default" })
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+
+    <script>
+        $(document).ready(function () {
+            // Star rating system
+            $('.star-rating .star').click(function () {
+                var rating = $(this).data('rating');
+                $('#rating-value').val(rating);
+
+                // Update star display
+                $('.star-rating .star').each(function (index) {
+                    var starIndex = index + 1;
+                    if (starIndex <= rating) {
+                        $(this).addClass('filled');
+                    } else {
+                        $(this).removeClass('filled');
+                    }
+                });
+
+                // Update rating text
+                var ratingTexts = ['Not rated', 'Poor', 'Fair', 'Good', 'Very Good', 'Excellent'];
+                $('#selected-rating-text').text(ratingTexts[rating] + ' (' + rating + '/5)');
+            });
+
+            // Character counter for review text
+            $('#ReviewText').on('input', function () {
+                var length = $(this).val().length;
+                $('#char-count').text(length);
+
+                if (length > 500) {
+                    $('#char-count').css('color', '#e74c3c');
+                } else {
+                    $('#char-count').css('color', '#2c3e50');
+                }
+            });
+
+            // Initialize character count
+            $('#ReviewText').trigger('input');
+
+            // Initialize star rating if there's a value
+            var initialRating = $('#rating-value').val();
+            if (initialRating) {
+                $('.star[data-rating="' + initialRating + '"]').trigger('click');
+            }
+        });
+    </script>
+}

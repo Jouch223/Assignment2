@@ -1,0 +1,45 @@
+@model BookManagementSystem.Models.Book
+
+@{
+    ViewBag.Title = "Delete Book";
+}
+
+<h2>Delete Book</h2>
+
+<div class="alert alert-danger">
+    <h4>Are you sure you want to delete this book?</h4>
+    <p>This action cannot be undone.</p>
+</div>
+
+<div class="book-delete-preview">
+    <div class="row">
+        <div class="col-md-3">
+            @if (!string.IsNullOrEmpty(Model.CoverImageUrl))
+            {
+                <img src="@Model.CoverImageUrl" alt="@Model.Title" class="img-responsive" />
+            }
+        </div>
+        <div class="col-md-9">
+            <h3>@Model.Title</h3>
+            <p><strong>Author:</strong> @Model.Author</p>
+            <p><strong>ISBN:</strong> @Model.ISBN</p>
+            <p><strong>Genre:</strong> @Model.Genre</p>
+            <p><strong>Published:</strong> @Model.PublicationYear</p>
+            <p><strong>Rating:</strong> @Model.Rating/5</p>
+        </div>
+    </div>
+</div>
+
+<div class="confirmation-message">
+    <p><strong>Warning:</strong> All reviews for this book will also be deleted.</p>
+</div>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-actions no-color">
+        <input type="submit" value="Delete" class="btn btn-danger" />
+        @Html.ActionLink("Cancel", "Details", new { id = Model.Id }, new { @class = "btn btn-default" })
+    </div>
+}

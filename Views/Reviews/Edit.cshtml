@@ -1,0 +1,87 @@
+@model BookManagementSystem.Models.Review
+
+@{
+    ViewBag.Title = "Edit Review";
+    var bookId = Model.BookId;
+    var bookTitle = ViewBag.BookTitle as string;
+}
+
+<div class="edit-review-page">
+    <div class="breadcrumb">
+        @Html.ActionLink("Home", "Index", "Home") &gt;
+        @Html.ActionLink("Books", "Index", "Books") &gt;
+        @Html.ActionLink(bookTitle, "Details", "Books", new { id = bookId }, null) &gt;
+        <span>Edit Review</span>
+    </div>
+
+    <h2>Edit Review for "@bookTitle"</h2>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-horizontal">
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            @Html.HiddenFor(model => model.Id)
+            @Html.HiddenFor(model => model.BookId)
+            @Html.HiddenFor(model => model.ReviewDate)
+
+            <!-- Same form fields as Create.cshtml -->
+            <div class="form-group">
+                @Html.LabelFor(model => model.ReviewerName, htmlAttributes: new { @class = "control-label" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ReviewerName, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ReviewerName, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.Rating, htmlAttributes: new { @class = "control-label" })
+                <div class="col-md-10">
+                    <div class="rating-input">
+                        <div class="star-rating">
+                            @for (int i = 1; i <= 5; i++)
+                            {
+                                <span class="star @(i <= Model.Rating ? "filled" : "")" data-rating="@i">бя</span>
+                            }
+                            @Html.HiddenFor(model => model.Rating, new { id = "rating-value" })
+                        </div>
+                        <div class="rating-labels">
+                            <span class="rating-text">Current rating:</span>
+                            <span class="selected-rating" id="selected-rating-text">
+                                @(Model.Rating == 0 ? "Not rated" : Model.Rating + "/5")
+                            </span>
+                        </div>
+                        @Html.ValidationMessageFor(model => model.Rating, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ReviewText, htmlAttributes: new { @class = "control-label" })
+                <div class="col-md-10">
+                    @Html.TextAreaFor(model => model.ReviewText, new { @class = "form-control", rows = 6 })
+                    <div class="character-count">
+                        <span id="char-count">@Model.ReviewText.Length</span>/500 characters
+                    </div>
+                    @Html.ValidationMessageFor(model => model.ReviewText, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Save Changes" class="btn btn-primary" />
+                    @Html.ActionLink("Cancel", "Details", "Books", new { id = bookId }, new { @class = "btn btn-default" })
+                    @Html.ActionLink("Delete", "Delete", new { id = Model.Id }, new { @class = "btn btn-danger" })
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    <script>
+        // Same JavaScript as Create.cshtml for star rating and character count
+    </script>
+}

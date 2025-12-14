@@ -1,0 +1,471 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\home\\statistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\home\\statistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\models\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:models\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\dal\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:dal\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\reviews\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\reviews\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\reviews\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\reviews\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\reviews\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\reviews\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|d:\\jouch\\web development\\assignment\\assignment2\\bookmanagementsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\scripts\\custom.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:scripts\\custom.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\models\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:models\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0AFB70-DAAC-4DAE-9C20-61636AFB0363}|BookManagementSystem.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Reviews\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reviews\\Create.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Reviews\\Create.cshtml",
+              "RelativeToolTip": "Views\\Reviews\\Create.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:21:59.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Books\\Details.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Details.cshtml",
+              "RelativeToolTip": "Views\\Books\\Details.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAqwKMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:15:18.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StatisticsViewModel.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\StatisticsViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\StatisticsViewModel.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\StatisticsViewModel.cs",
+              "RelativeToolTip": "Models\\StatisticsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:36:24.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Statistics.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\Statistics.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Statistics.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\Statistics.cshtml*",
+              "RelativeToolTip": "Views\\Home\\Statistics.cshtml*",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEIAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T07:37:17.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Site.css",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Content\\Site.css",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Content\\Site.css*",
+              "RelativeToolTip": "Content\\Site.css*",
+              "ViewState": "AgIAABcEAAAAAAAAAAAAADsEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-13T14:58:24.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\DAL\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "DAL\\DatabaseInitializer.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\DAL\\DatabaseInitializer.cs",
+              "RelativeToolTip": "DAL\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwEwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:03:38.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Reviews\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reviews\\Edit.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Reviews\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Reviews\\Edit.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:23:20.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Reviews\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reviews\\Delete.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Reviews\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Reviews\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:23:36.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:25:30.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReviewsController.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAUwKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:21:14.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Books\\Delete.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Books\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:17:33.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Books\\Edit.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:17:10.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Books\\Create.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAqwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:16:38.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T14:58:38.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T14:57:56.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "custom.js",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Scripts\\custom.js",
+              "RelativeDocumentMoniker": "Scripts\\custom.js",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Scripts\\custom.js",
+              "RelativeToolTip": "Scripts\\custom.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-13T15:02:28.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T14:58:14.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvykAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:57:10.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvx0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:02:47.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Global.asax.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Global.asax.cs",
+              "RelativeToolTip": "Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:03:47.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T14:58:06.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Books\\Index.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwG8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T14:57:43.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAUwMoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:56:57.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-13T14:53:59.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookDbContext.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\BookDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\BookDbContext.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\BookDbContext.cs",
+              "RelativeToolTip": "Models\\BookDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:53:23.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "Models\\Review.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\Review.cs",
+              "RelativeToolTip": "Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:53:09.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\assignment\\assignment2\\BookManagementSystem\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:52:12.247Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

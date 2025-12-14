@@ -1,0 +1,112 @@
+@model IEnumerable<BookManagementSystem.Models.Book>
+
+@{
+    ViewBag.Title = "Book Collection";
+}
+
+<!-- Search and Filter Section -->
+<div class="search-filter-panel">
+    <h2>Book Collection</h2>
+
+    <!-- SEARCH FUNCTIONALITY -->
+    @using (Html.BeginForm("Index", "Books", FormMethod.Get))
+    {
+        <div class="row">
+            <div class="col-md-4">
+                <div class="input-group">
+                    @Html.TextBox("searchString", ViewBag.SearchString as string,
+                        new { @class = "form-control", placeholder = "Search books..." })
+                    <span class="input-group-btn">
+                        <button class="btn btn-primary" type="submit">
+                            <i class="glyphicon glyphicon-search"></i> Search
+                        </button>
+                    </span>
+                </div>
+            </div>
+
+            <!-- FILTER FUNCTIONALITY -->
+            <div class="col-md-3">
+                @Html.DropDownList("genreFilter",
+                    new SelectList(ViewBag.Genres, ViewBag.GenreFilter as string),
+                    "All Genres",
+                    new { @class = "form-control", onchange = "this.form.submit()" })
+            </div>
+
+            <!-- SORT FUNCTIONALITY -->
+            <div class="col-md-3">
+                @{
+                    var sortOptions = new SelectListItem[]
+                    {
+                        new SelectListItem { Text = "Title (A-Z)", Value = "" },
+                        new SelectListItem { Text = "Title (Z-A)", Value = "title_desc" },
+                        new SelectListItem { Text = "Author (A-Z)", Value = "author" },
+                        new SelectListItem { Text = "Author (Z-A)", Value = "author_desc" },
+                        new SelectListItem { Text = "Year (Oldest)", Value = "year" },
+                        new SelectListItem { Text = "Year (Newest)", Value = "year_desc" },
+                        new SelectListItem { Text = "Rating (Lowest)", Value = "rating" },
+                        new SelectListItem { Text = "Rating (Highest)", Value = "rating_desc" }
+                };
+
+                    var currentSort = ViewBag.CurrentSort as string ?? "";
+                }
+                @Html.DropDownList("sortOrder",
+                    new SelectList(sortOptions, "Value", "Text", currentSort),
+                    new { @class = "form-control", onchange = "this.form.submit()" })
+            </div>
+
+            <div class="col-md-2">
+                @Html.ActionLink("Add New Book", "Create", null, new { @class = "btn btn-success" })
+            </div>
+        </div>
+    }
+</div>
+
+<!-- Books Grid -->
+<div class="books-grid">
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            <p>No books found. @Html.ActionLink("Add a new book", "Create") to get started.</p>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var book in Model)
+            {
+                <div class="col-md-4 book-card">
+                    <div class="card">
+                        <div class="card-header">
+                            <h4>@book.Title</h4>
+                            <small>by @book.Author</small>
+                        </div>
+                        <div class="card-body">
+                            @if (!string.IsNullOrEmpty(book.CoverImageUrl))
+                            {
+                                <img src="@book.CoverImageUrl" alt="@book.Title" class="book-cover" />
+                            }
+                            <p><strong>Genre:</strong> @book.Genre</p>
+                            <p><strong>Year:</strong> @book.PublicationYear</p>
+                            <p><strong>ISBN:</strong> @book.ISBN</p>
+                            <div class="rating">
+                                @for (int i = 1; i <= 5; i++)
+                                {
+                                    <span class="star @(i <= book.Rating ? "filled" : "")">бя</span>
+                                }
+                                <span>(@book.Rating.ToString("0.0"))</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            @Html.ActionLink("Details", "Details", new { id = book.Id },
+                                new { @class = "btn btn-info btn-sm" })
+                            @Html.ActionLink("Edit", "Edit", new { id = book.Id },
+                                new { @class = "btn btn-warning btn-sm" })
+                            @Html.ActionLink("Delete", "Delete", new { id = book.Id },
+                                new { @class = "btn btn-danger btn-sm" })
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
